@@ -1,0 +1,159 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fff;
+  color: #333;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  background: #fff;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+header .logo h2 {
+  font-size: 1.5rem;
+}
+header .logo span {
+  color: #c69963;
+}
+nav ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+.menu-toggle {
+  display: none;
+}
+
+/* HERO */
+.pdp-hero {
+  text-align: center;
+  padding: 20px;
+}
+.pdp-hero img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+.thumbnails {
+  margin-top: 15px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.thumbnails img {
+  width: 80px;
+  height: 60px;
+  object-fit: cover;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: transform 0.3s;
+}
+.thumbnails img:hover {
+  transform: scale(1.05);
+}
+
+/* INFO */
+.pdp-info {
+  padding: 40px;
+  max-width: 900px;
+  margin: auto;
+}
+.pdp-info h1 {
+  font-size: 2rem;
+  margin-bottom: 10px;
+}
+.price {
+  font-size: 1.8rem;
+  color: #c69963;
+  font-weight: bold;
+}
+.actions {
+  margin: 20px 0;
+}
+.actions button {
+  margin-right: 10px;
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.actions .visit {
+  background: #c69963;
+  color: #fff;
+}
+.actions .whatsapp {
+  background: #25d366;
+  color: #fff;
+}
+.details {
+  display: flex;
+  gap: 30px;
+  margin: 20px 0;
+}
+.details p {
+  font-size: 1rem;
+}
+.description {
+  margin-top: 30px;
+}
+
+/* RELATED */
+.related {
+  background: #101d2c;
+  padding: 15px 200px;
+}
+.related h2 {
+  margin-bottom: 20px;
+  text-align: center;
+  color: #fff;
+}
+.properties {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+}
+.property-card {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0px 2px 6px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  overflow: hidden;
+}
+.property-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+.property-card h3 {
+  margin: 10px 0;
+}
+.property-card .price {
+  color: #c69963;
+  font-weight: bold;
+}
+.property-card button {
+  margin: 10px;
+  padding: 8px 15px;
+  border: 2px solid #c69963;
+  background: none;
+  color: #c69963;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.property-card button:hover {
+  background: #c69963;
+  color: #fff;
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "id": "pinheiros",
+    "titulo": "Casa Pinheiros",
+    "local": "Pinheiros - São Paulo-SP",
+    "preco": "R$ 1.600.000,00",
+    "quartos": 8,
+    "banheiros": 6,
+    "vagas": 12,
+    "area": 550,
+    "descricao": "Linda casa em Pinheiros com design moderno e espaço para toda a família.",
+    "imagens": [
+      "../assets/imoveis/imovel1.avif",
+      "../assets/imoveis/salaImovel1.avif",
+      "../assets/imoveis/cozinhaImovel1.avif",
+      "../assets/imoveis/banheiroImovel1.avif"
+    ]
+  },
+  {
+    "id": "alphaville",
+    "titulo": "Casa Alpha Ville",
+    "local": "Alpha Ville - São Paulo-SP",
+    "preco": "R$ 1.600.000,00",
+    "quartos": 6,
+    "banheiros": 5,
+    "vagas": 8,
+    "area": 480,
+    "descricao": "Imóvel de alto padrão em Alphaville com segurança e conforto.",
+    "imagens": [
+      "../assets/imoveis/imovel2.avif",
+      "../assets/imoveis/salaImovel2.avif",
+      "../assets/imoveis/cozinhaImovel2.avif",
+      "../assets/imoveis/banheiroImovel2.avif"
+    ]
+  },
+  {
+    "id": "centro",
+    "titulo": "Mansão Centro",
+    "local": "Centro - São Paulo-SP",
+    "preco": "R$ 3.000.000,00",
+    "quartos": 12,
+    "banheiros": 10,
+    "vagas": 24,
+    "area": 1200,
+    "descricao": "Mansão imponente no centro de São Paulo, perfeita para eventos e família grande.",
+    "imagens": [
+      "../assets/imoveis/imovel3.avif",
+      "../assets/imoveis/salaImovel3.avif",
+      "../assets/imoveis/cozinhaImovel3.avif",
+      "../assets/imoveis/banheiroImovel3.avif"
+    ]
+  },
+  {
+    "id": "interior",
+    "titulo": "Casa Interior",
+    "local": "Interior - São Paulo-SP",
+    "preco": "R$ 2.400.000,00",
+    "quartos": 5,
+    "banheiros": 4,
+    "vagas": 4,
+    "area": 350,
+    "descricao": "Casa aconchegante no interior, ideal para descanso e contato com a natureza.",
+    "imagens": [
+      "../assets/imoveis/imovel4.avif",
+      "../assets/imoveis/salaImovel4.avif",
+      "../assets/imoveis/cozinhaImovel4.avif",
+      "../assets/imoveis/banheiroImovel4.avif"
+    ]
+  }
+]

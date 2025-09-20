@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Imobiliária JC</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- HEADER -->
+    <header>
+      <div class="logo">
+        <h2>Imobiliária <span>M4T</span></h2>
+      </div>
+      <nav id="nav">
+        <ul>
+          <li><a href="#">Casas</a></li>
+          <li><a href="#">Contato</a></li>
+          <li><a href="#">Quem Somos</a></li>
+        </ul>
+      </nav>
+      <div class="menu-toggle" id="menu-toggle">☰</div>
+    </header>
+
+    <!-- HERO / SLIDER -->
+    <section class="hero">
+      <div class="slider">
+        <img
+          src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c"
+          alt="Casa Moderna"
+          class="active"
+        />
+        <img
+          src="./assets/banner/photo-1570129477492-45c003edd2be.avif"
+          alt="Casa Luxuosa"
+        />
+        <img src="./assets/banner/casaPiscina.avif" alt="Casa com Piscina" />
+      </div>
+      <div class="hero-content">
+        <h1>Sua casa dos sonhos está aqui</h1>
+        <div class="slider-controls">
+          <button id="prev">&#10094;</button>
+          <button id="next">&#10095;</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- LISTA DE IMÓVEIS -->
+    <section class="imoveisDisponiveis">
+      <h2>Imóveis Disponíveis</h2>
+      <div class="properties" id="lista-imoveis"></div>
+
+      <!-- Os cards serão renderizados dinamicamente -->
+    </section>
+
+    <!-- SCRIPTS -->
+    <script src="./js/script.js"></script>
+  </body>
+</html>
